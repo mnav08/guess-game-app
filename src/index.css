@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-felt-teal: #0f7c7a;
+  --color-card-cream: #fff7e0;
+  --color-stamp-red: #c8372d;
+  --color-ink: #1f2a2a;
+  --color-deep-teal: #0a5654;
+
+  --font-display: "Alfa Slab One", system-ui, sans-serif;
+  --font-body: "Karla", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}

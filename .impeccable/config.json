@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "src/components/Home.tsx"
+        ],
+        "createdAt": "2026-12-24T22:46:51.213Z",
+        "reason": "project brief (docs/project-brief.md) specifies chunky buttons with a darker bottom edge for a pressed-key look — intentional retro board-game style, not an accidental clash"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "src/components/Instructions.tsx"
+        ],
+        "createdAt": "2026-12-24T22:49:21.192Z",
+        "reason": "project brief (docs/project-brief.md) specifies chunky buttons with a darker bottom edge for a pressed-key look — same intentional pattern already approved for Home.tsx"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "src/components/Playing.tsx"
+        ],
+        "createdAt": "2026-12-24T22:54:31.156Z",
+        "reason": "project brief (docs/project-brief.md) specifies chunky buttons with a darker bottom edge for a pressed-key look — same intentional pattern already approved for Home.tsx and Instructions.tsx"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "src/components/TimesUp.tsx"
+        ],
+        "createdAt": "2026-12-24T22:55:45.587Z",
+        "reason": "project brief (docs/project-brief.md) specifies chunky buttons with a darker bottom edge for a pressed-key look — same intentional pattern already approved for Home.tsx, Instructions.tsx and Playing.tsx"
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "succeeded": [
+    {
+      "id": "the-notorious-big",
+      "name": "The Notorious B.I.G.",
+      "title": "The Notorious B.I.G."
+    },
+    {
+      "id": "kamala-harris",
+      "name": "Kamala Harris",
+      "title": "Kamala Harris"
+    },
+    {
+      "id": "hillary-clinton",
+      "name": "Hillary Clinton",
+      "title": "Hillary Clinton"
+    },
+    {
+      "id": "harry-potter",
+      "name": "Harry Potter",
+      "title": "Harry Potter (character)"
+    },
+    {
+      "id": "peter-parker",
+      "name": "Peter Parker",
+      "title": "Spider-Man"
+    },
+    {
+      "id": "freddy-krueger",
+      "name": "Freddy Krueger",
+      "title": "Freddy Krueger"
+    },
+    {
+      "id": "sabrina-carpenter",
+      "name": "Sabrina Carpenter",
+      "title": "Sabrina Carpenter"
+    },
+    {
+      "id": "lamine-yamal",
+      "name": "Lamine Yamal",
+      "title": "Lamine Yamal"
+    },
+    {
+      "id": "vinicius-jr",
+      "name": "Vinícius Jr.",
+      "title": "Vinícius Júnior"
+    },
+    {
+      "id": "robert-downey-jr",
+      "name": "Robert Downey Jr.",
+      "title": "Robert Downey Jr."
+    },
+    {
+      "id": "chris-evans",
+      "name": "Chris Evans",
+      "title": "Chris Evans (actor)"
+    },
+    {
+      "id": "astroworld",
+      "name": "Astroworld",
+      "title": "Astroworld Festival crowd crush"
+    },
+    {
+      "id": "9-11",
+      "name": "9/11",
+      "title": "September 11 attacks"
+    },
+    {
+      "id": "capitol-riot",
+      "name": "Capitol Riot",
+      "title": "January 6 United States Capitol attack"
+    },
+    {
+      "id": "jfk-assassination",
+      "name": "JFK Assassination",
+      "title": "Assassination of John F. Kennedy"
+    },
+    {
+      "id": "will-smith-slaps-chris-rock",
+      "name": "Will Smith Slaps Chris Rock",
+      "title": "Will Smith–Chris Rock slapping incident"
+    },
+    {
+      "id": "logan-paul-suicide-forest-video",
+      "name": "Logan Paul Suicide Forest Video",
+      "title": "Logan Paul"
+    },
+    {
+      "id": "titanic-sinking",
+      "name": "Titanic Sinking",
+      "title": "Sinking of the Titanic"
+    },
+    {
+      "id": "covid-19-pandemic",
+      "name": "COVID-19 Pandemic",
+      "title": "COVID-19 pandemic"
+    },
+    {
+      "id": "courage-the-cowardly-dog",
+      "name": "Courage the Cowardly Dog",
+      "title": "Courage the Cowardly Dog"
+    },
+    {
+      "id": "godzilla",
+      "name": "Godzilla",
+      "title": "Godzilla"
+    },
+    {
+      "id": "sally",
+      "name": "Sally",
+      "title": "List of The Nightmare Before Christmas characters"
+    },
+    {
+      "id": "frankensteins-monster",
+      "name": "Frankenstein's Monster",
+      "title": "Frankenstein's monster"
+    },
+    {
+      "id": "spongebob-squarepants",
+      "name": "SpongeBob SquarePants",
+      "title": "SpongeBob SquarePants (character)"
+    },
+    {
+      "id": "scooby-doo",
+      "name": "Scooby-Doo",
+      "title": "Scooby-Doo (character)"
+    }
+  ],
+  "needsManual": [
+    {
+      "id": "ghostface",
+      "name": "Ghostface",
+      "reason": "no image found"
+    },
+    {
+      "id": "lola-bunny",
+      "name": "Lola Bunny",
+      "reason": "no image found"
+    },
+    {
+      "id": "powerpuff-girls",
+      "name": "Powerpuff Girls",
+      "reason": "no image found"
+    },
+    {
+      "id": "jack-skellington",
+      "name": "Jack Skellington",
+      "reason": "no image found"
+    }
+  ]
+}

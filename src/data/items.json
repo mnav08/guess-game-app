@@ -1,0 +1,326 @@
+[
+  {
+    "id": "jeffrey-epstein",
+    "name": "Jeffrey Epstein",
+    "category": "Famous person",
+    "image": "/images/jeffrey-epstein.jpg"
+  },
+  {
+    "id": "druski",
+    "name": "Druski",
+    "category": "Famous person",
+    "image": "/images/druski.jpg"
+  },
+  {
+    "id": "erika-kirk",
+    "name": "Erika Kirk",
+    "category": "Famous person",
+    "image": "/images/erika-kirk.jpg"
+  },
+  {
+    "id": "kanye-west",
+    "name": "Kanye West",
+    "category": "Famous person",
+    "image": "/images/kanye-west.jpg"
+  },
+  {
+    "id": "lionel-messi",
+    "name": "Lionel Messi",
+    "category": "Famous person",
+    "image": "/images/lionel-messi.jpg"
+  },
+  {
+    "id": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "category": "Famous person",
+    "image": "/images/cristiano-ronaldo.jpg"
+  },
+  {
+    "id": "abraham-lincoln",
+    "name": "Abraham Lincoln",
+    "category": "Famous person",
+    "image": "/images/abraham-lincoln.jpg"
+  },
+  {
+    "id": "ghislaine-maxwell",
+    "name": "Ghislaine Maxwell",
+    "category": "Famous person",
+    "image": "/images/ghislaine-maxwell.jpg"
+  },
+  {
+    "id": "michael-jackson",
+    "name": "Michael Jackson",
+    "category": "Famous person",
+    "image": "/images/michael-jackson.jpg"
+  },
+  {
+    "id": "marie-curie",
+    "name": "Marie Curie",
+    "category": "Famous person",
+    "image": "/images/marie-curie.jpg"
+  },
+  {
+    "id": "adolf-hitler",
+    "name": "Adolf Hitler",
+    "category": "Famous person",
+    "image": "/images/adolf-hitler.jpg"
+  },
+  {
+    "id": "vladimir-putin",
+    "name": "Vladimir Putin",
+    "category": "Famous person",
+    "image": "/images/vladimir-putin.jpg"
+  },
+  {
+    "id": "donald-trump",
+    "name": "Donald Trump",
+    "category": "Famous person",
+    "image": "/images/donald-trump.jpg"
+  },
+  {
+    "id": "megan-fox",
+    "name": "Megan Fox",
+    "category": "Famous person",
+    "image": "/images/megan-fox.jpg"
+  },
+  {
+    "id": "demi-lovato",
+    "name": "Demi Lovato",
+    "category": "Famous person",
+    "image": "/images/demi-lovato.jpg"
+  },
+  {
+    "id": "daniella-monet",
+    "name": "Daniella Monet",
+    "category": "Famous person",
+    "image": "/images/daniella-monet.jpg"
+  },
+  {
+    "id": "britney-spears",
+    "name": "Britney Spears",
+    "category": "Famous person",
+    "image": "/images/britney-spears.jpg"
+  },
+  {
+    "id": "diddy",
+    "name": "Diddy",
+    "category": "Famous person",
+    "image": "/images/diddy.jpg"
+  },
+  {
+    "id": "tupac-shakur",
+    "name": "Tupac Shakur",
+    "category": "Famous person",
+    "image": "/images/tupac-shakur.jpg"
+  },
+  {
+    "id": "the-notorious-big",
+    "name": "The Notorious B.I.G.",
+    "category": "Famous person",
+    "image": "/images/the-notorious-big.jpg"
+  },
+  {
+    "id": "kamala-harris",
+    "name": "Kamala Harris",
+    "category": "Famous person",
+    "image": "/images/kamala-harris.jpg"
+  },
+  {
+    "id": "miley-cyrus",
+    "name": "Miley Cyrus",
+    "category": "Famous person",
+    "image": "/images/miley-cyrus.jpg"
+  },
+  {
+    "id": "hillary-clinton",
+    "name": "Hillary Clinton",
+    "category": "Famous person",
+    "image": "/images/hillary-clinton.jpg"
+  },
+  {
+    "id": "harry-potter",
+    "name": "Harry Potter",
+    "category": "Famous person",
+    "image": "/images/harry-potter.jpg"
+  },
+  {
+    "id": "peter-parker",
+    "name": "Peter Parker",
+    "category": "Famous person",
+    "image": "/images/peter-parker.jpg"
+  },
+  {
+    "id": "zendaya",
+    "name": "Zendaya",
+    "category": "Famous person",
+    "image": "/images/zendaya.jpg"
+  },
+  {
+    "id": "freddy-krueger",
+    "name": "Freddy Krueger",
+    "category": "Famous person",
+    "image": "/images/freddy-krueger.jpg"
+  },
+  {
+    "id": "katy-perry",
+    "name": "Katy Perry",
+    "category": "Famous person",
+    "image": "/images/katy-perry.jpg"
+  },
+  {
+    "id": "taylor-swift",
+    "name": "Taylor Swift",
+    "category": "Famous person",
+    "image": "/images/taylor-swift.jpg"
+  },
+  {
+    "id": "sabrina-carpenter",
+    "name": "Sabrina Carpenter",
+    "category": "Famous person",
+    "image": "/images/sabrina-carpenter.jpg"
+  },
+  {
+    "id": "olivia-rodrigo",
+    "name": "Olivia Rodrigo",
+    "category": "Famous person",
+    "image": "/images/olivia-rodrigo.jpg"
+  },
+  {
+    "id": "lamine-yamal",
+    "name": "Lamine Yamal",
+    "category": "Famous person",
+    "image": "/images/lamine-yamal.jpg"
+  },
+  {
+    "id": "vinicius-jr",
+    "name": "Vinícius Jr.",
+    "category": "Famous person",
+    "image": "/images/vinicius-jr.jpg"
+  },
+  {
+    "id": "albert-einstein",
+    "name": "Albert Einstein",
+    "category": "Famous person",
+    "image": "/images/albert-einstein.jpg"
+  },
+  {
+    "id": "robert-downey-jr",
+    "name": "Robert Downey Jr.",
+    "category": "Famous person",
+    "image": "/images/robert-downey-jr.jpg"
+  },
+  {
+    "id": "chris-evans",
+    "name": "Chris Evans",
+    "category": "Famous person",
+    "image": "/images/chris-evans.jpg"
+  },
+  {
+    "id": "jennifer-lawrence",
+    "name": "Jennifer Lawrence",
+    "category": "Famous person",
+    "image": "/images/jennifer-lawrence.jpg"
+  },
+  {
+    "id": "bad-bunny",
+    "name": "Bad Bunny",
+    "category": "Famous person",
+    "image": "/images/bad-bunny.jpg"
+  },
+  {
+    "id": "astroworld",
+    "name": "Astroworld",
+    "category": "Event",
+    "image": "/images/astroworld.jpg"
+  },
+  {
+    "id": "9-11",
+    "name": "9/11",
+    "category": "Event",
+    "image": "/images/9-11.jpg"
+  },
+  {
+    "id": "capitol-riot",
+    "name": "Capitol Riot",
+    "category": "Event",
+    "image": "/images/capitol-riot.jpg"
+  },
+  {
+    "id": "jfk-assassination",
+    "name": "JFK Assassination",
+    "category": "Event",
+    "image": "/images/jfk-assassination.jpg"
+  },
+  {
+    "id": "will-smith-slaps-chris-rock",
+    "name": "Will Smith Slaps Chris Rock",
+    "category": "Event",
+    "image": "/images/will-smith-slaps-chris-rock.jpg"
+  },
+  {
+    "id": "titanic-sinking",
+    "name": "Titanic Sinking",
+    "category": "Event",
+    "image": "/images/titanic-sinking.jpg"
+  },
+  {
+    "id": "covid-19-pandemic",
+    "name": "COVID-19 Pandemic",
+    "category": "Event",
+    "image": "/images/covid-19-pandemic.jpg"
+  },
+  {
+    "id": "gta-6-release",
+    "name": "GTA 6 Release",
+    "category": "Event",
+    "image": "/images/gta-6-release.jpg"
+  },
+  {
+    "id": "moon-landing",
+    "name": "Moon Landing",
+    "category": "Event",
+    "image": "/images/moon-landing.jpg"
+  },
+  {
+    "id": "simba",
+    "name": "Simba",
+    "category": "Cartoon character",
+    "image": "/images/simba.jpg"
+  },
+  {
+    "id": "courage-the-cowardly-dog",
+    "name": "Courage the Cowardly Dog",
+    "category": "Cartoon character",
+    "image": "/images/courage-the-cowardly-dog.jpg"
+  },
+  {
+    "id": "godzilla",
+    "name": "Godzilla",
+    "category": "Cartoon character",
+    "image": "/images/godzilla.jpg"
+  },
+  {
+    "id": "frankensteins-monster",
+    "name": "Frankenstein's Monster",
+    "category": "Cartoon character",
+    "image": "/images/frankensteins-monster.jpg"
+  },
+  {
+    "id": "dracula",
+    "name": "Dracula",
+    "category": "Cartoon character",
+    "image": "/images/dracula.jpg"
+  },
+  {
+    "id": "spongebob-squarepants",
+    "name": "SpongeBob SquarePants",
+    "category": "Cartoon character",
+    "image": "/images/spongebob-squarepants.jpg"
+  },
+  {
+    "id": "scooby-doo",
+    "name": "Scooby-Doo",
+    "category": "Cartoon character",
+    "image": "/images/scooby-doo.jpg"
+  }
+]
