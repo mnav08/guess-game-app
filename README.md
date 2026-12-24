@@ -20,6 +20,10 @@ npm install
 npm run dev
 ```
 
+## Live demo
+
+[Live demo link](https://mnav08.github.io/guess-game-app/)
+
 Open the local URL printed by Vite.
 
 ## Scripts
